@@ -1,8 +1,8 @@
 import io
 from contextlib import redirect_stdout
 
-import pandas as pd
-import streamlit as st
+import pandas as pd # type: ignore
+import streamlit as st # type: ignore
 
 st.set_page_config(page_title="My Data Quest", layout="wide")
 
