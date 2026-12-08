@@ -1,5 +1,6 @@
 import io
 from contextlib import redirect_stdout
+from pathlib import Path
 
 import pandas as pd # type: ignore
 import streamlit as st # type: ignore
@@ -13,7 +14,8 @@ st.caption("By Ibrahim Alyatama · Dataset: Music Tracks")
 # 2. LOAD THE DATA
 @st.cache_data
 def load_data():
-    return pd.read_csv(r"C:\Users\user\Desktop\Data Quest\music_tracks.csv")
+    csv_path = Path(__file__).resolve().parent / "music_tracks.csv"
+    return pd.read_csv(csv_path)
 
 df = load_data()
 with st.expander("Peek at the raw data"):
