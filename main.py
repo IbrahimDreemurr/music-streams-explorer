@@ -8,7 +8,7 @@ import streamlit as st # type: ignore
 st.set_page_config(page_title="My Data Quest", layout="wide")
 
 # 1. THE QUESTION
-st.title("Do higher-energy songs get streamed more than calmer ones?")
+st.title("Do high energy songs get streamed more than calm ones?")
 st.caption("By Ibrahim Alyatama · Dataset: Music Tracks")
 
 # 2. LOAD THE DATA
